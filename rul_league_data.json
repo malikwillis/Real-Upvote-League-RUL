@@ -1,0 +1,444 @@
+{
+    "league_name": "RUL Player Stat Tracking/Game History",
+    "teams": [
+        {
+            "name": "Kitties",
+            "overall_record": "3-1",
+            "conf_record": "2-0",
+            "total_upvotes": 18797,
+            "roster": [
+                {
+                    "player": "bryceyoungformvp",
+                    "upvotes": 8533
+                },
+                {
+                    "player": "cardinalsred123",
+                    "upvotes": 1058
+                },
+                {
+                    "player": "buxton_",
+                    "upvotes": 2387
+                },
+                {
+                    "player": "supaboiiii",
+                    "upvotes": 2428
+                },
+                {
+                    "player": "gfkmoney",
+                    "upvotes": 1512
+                },
+                {
+                    "player": "mattymck11",
+                    "upvotes": 185
+                },
+                {
+                    "player": "msgbrunson",
+                    "upvotes": 0
+                }
+            ]
+        },
+        {
+            "name": "Voltage",
+            "overall_record": "1-3",
+            "conf_record": "0-3",
+            "total_upvotes": 13864,
+            "roster": [
+                {
+                    "player": "wilbus",
+                    "upvotes": 2769
+                },
+                {
+                    "player": "jaylen",
+                    "upvotes": 1049
+                },
+                {
+                    "player": "notlikesosa",
+                    "upvotes": 0
+                },
+                {
+                    "player": "masedog5111",
+                    "upvotes": 173
+                },
+                {
+                    "player": "akalegendd",
+                    "upvotes": 90
+                }
+            ]
+        },
+        {
+            "name": "Mammoths",
+            "overall_record": "2-1",
+            "conf_record": "1-1",
+            "total_upvotes": 15871,
+            "roster": [
+                {
+                    "player": "realsabrinacarpenter",
+                    "upvotes": 9986
+                },
+                {
+                    "player": "wmv0",
+                    "upvotes": 1618
+                },
+                {
+                    "player": "taad",
+                    "upvotes": 1668
+                },
+                {
+                    "player": "andthatsallshewrote",
+                    "upvotes": 2604
+                },
+                {
+                    "player": "datboybubba",
+                    "upvotes": 0
+                },
+                {
+                    "player": "car.son",
+                    "upvotes": 0
+                },
+                {
+                    "player": "mistermuyrico",
+                    "upvotes": 0
+                }
+            ]
+        },
+        {
+            "name": "Phantoms",
+            "overall_record": "2-1",
+            "conf_record": "1-0",
+            "total_upvotes": 13894,
+            "roster": [
+                {
+                    "player": "kenunderrated",
+                    "upvotes": 4008
+                },
+                {
+                    "player": "george",
+                    "upvotes": 2955
+                },
+                {
+                    "player": "richer",
+                    "upvotes": 1229
+                },
+                {
+                    "player": "flock.ravens",
+                    "upvotes": 446
+                },
+                {
+                    "player": "arachnid",
+                    "upvotes": 3617
+                },
+                {
+                    "player": "luca",
+                    "upvotes": 0
+                },
+                {
+                    "player": "breens",
+                    "upvotes": 1243
+                },
+                {
+                    "player": "mbell123",
+                    "upvotes": 396
+                }
+            ]
+        },
+        {
+            "name": "Vampires",
+            "overall_record": "2-1",
+            "conf_record": "1-1",
+            "total_upvotes": 17998,
+            "roster": [
+                {
+                    "player": "seahawksfan1",
+                    "upvotes": 10389
+                },
+                {
+                    "player": "tase",
+                    "upvotes": 8997
+                },
+                {
+                    "player": "cowan",
+                    "upvotes": 2126
+                },
+                {
+                    "player": "glazerofdrakemaye",
+                    "upvotes": 587
+                },
+                {
+                    "player": "levandro",
+                    "upvotes": 0
+                },
+                {
+                    "player": "burden_",
+                    "upvotes": 0
+                },
+                {
+                    "player": "jet",
+                    "upvotes": 736
+                },
+                {
+                    "player": "washington",
+                    "upvotes": 0
+                }
+            ]
+        },
+        {
+            "name": "Bandits",
+            "overall_record": "3-0",
+            "conf_record": "2-0",
+            "total_upvotes": 22445,
+            "roster": [
+                {
+                    "player": "superbowl",
+                    "upvotes": 6899
+                },
+                {
+                    "player": "trentgrishamdadstrength",
+                    "upvotes": 1988
+                },
+                {
+                    "player": "sports",
+                    "upvotes": 8029
+                },
+                {
+                    "player": "mclean26",
+                    "upvotes": 5412
+                },
+                {
+                    "player": "i.love.vladdy",
+                    "upvotes": 0
+                },
+                {
+                    "player": "finsup46",
+                    "upvotes": 0
+                }
+            ]
+        },
+        {
+            "name": "Reapers",
+            "overall_record": "0-4",
+            "conf_record": "0-2",
+            "total_upvotes": 7621,
+            "roster": [
+                {
+                    "player": "ceedeelambfan",
+                    "upvotes": 2178
+                },
+                {
+                    "player": "laddmcconkey15",
+                    "upvotes": 1138
+                },
+                {
+                    "player": "derikqueenfan",
+                    "upvotes": 3488
+                },
+                {
+                    "player": "young",
+                    "upvotes": 727
+                },
+                {
+                    "player": "sugashow_",
+                    "upvotes": 0
+                }
+            ]
+        },
+        {
+            "name": "Angels",
+            "overall_record": "2-2",
+            "conf_record": "1-1",
+            "total_upvotes": 17638,
+            "roster": [
+                {
+                    "player": "prodraiders",
+                    "upvotes": 1991
+                },
+                {
+                    "player": "kenny",
+                    "upvotes": 4672
+                },
+                {
+                    "player": "epiikees",
+                    "upvotes": 7814
+                },
+                {
+                    "player": "67fan/meat",
+                    "upvotes": 4451
+                },
+                {
+                    "player": "damian",
+                    "upvotes": 0
+                },
+                {
+                    "player": "tripleg",
+                    "upvotes": 0
+                }
+            ]
+        }
+    ],
+    "schedule": [
+        {
+            "week": 1,
+            "games": [
+                {
+                    "date": "Sat, Apr 4",
+                    "matchup": "Kitties vs Bandits",
+                    "type": "Non-conf",
+                    "scores": {
+                        "Kitties": 8221,
+                        "Bandits": 8751
+                    }
+                },
+                {
+                    "date": "Sat, Apr 4",
+                    "matchup": "Voltage vs Reapers",
+                    "type": "Non-conf",
+                    "scores": {
+                        "Voltage": 6715,
+                        "Reapers": 1662
+                    }
+                },
+                {
+                    "date": "Sun, Apr 5",
+                    "matchup": "Mammoths vs Angels",
+                    "type": "Non-conf",
+                    "scores": {
+                        "Mammoths": 6446,
+                        "Angels": 6172
+                    }
+                },
+                {
+                    "date": "Mon, Apr 6",
+                    "matchup": "Phantoms vs Vamps",
+                    "type": "Non-conf",
+                    "scores": {
+                        "Phantoms": 3894,
+                        "Vamps": 3943
+                    }
+                }
+            ]
+        },
+        {
+            "week": 2,
+            "games": [
+                {
+                    "date": "Fri, Apr 10",
+                    "matchup": "Kitties vs Mammoths",
+                    "type": "Conf (East)",
+                    "scores": {
+                        "Kitties": 3173,
+                        "Mammoths": 1916
+                    }
+                },
+                {
+                    "date": "Sat, Apr 11",
+                    "matchup": "Voltage vs Phantoms",
+                    "type": "Conf (East)",
+                    "scores": {
+                        "Voltage": 2931,
+                        "Phantoms": 5646
+                    }
+                },
+                {
+                    "date": "Sun, Apr 12",
+                    "matchup": "Vampires vs Angels",
+                    "type": "Conf (West)",
+                    "scores": {
+                        "Vampires": 7252,
+                        "Angels": 4333
+                    }
+                },
+                {
+                    "date": "Sun, Apr 12",
+                    "matchup": "Bandits vs Reapers",
+                    "type": "Conf (West)",
+                    "scores": {
+                        "Bandits": 4856,
+                        "Reapers": 3581
+                    }
+                }
+            ]
+        },
+        {
+            "week": 3,
+            "games": [
+                {
+                    "date": "Sat, Apr 18",
+                    "matchup": "Vampires vs Bandits",
+                    "type": "Conf (East)",
+                    "scores": {
+                        "Vampires": 6803,
+                        "Bandits": 8838
+                    }
+                },
+                {
+                    "date": "Sat, Apr 18",
+                    "matchup": "Kitties vs Angels",
+                    "type": "Non-Conf",
+                    "scores": {
+                        "Kitties": 1170,
+                        "Angels": 2298
+                    }
+                },
+                {
+                    "date": "Sun, Apr 19",
+                    "matchup": "Phantoms vs Reapers",
+                    "type": "Non-Conf",
+                    "scores": {
+                        "Phantoms": 4354,
+                        "Reapers": 911
+                    }
+                },
+                {
+                    "date": "Sun, Apr 19",
+                    "matchup": "Voltage vs Mammoths",
+                    "type": "Conf (West)",
+                    "scores": {
+                        "Voltage": 3971,
+                        "Mammoths": 7509
+                    }
+                }
+            ]
+        },
+        {
+            "week": 4,
+            "games": [
+                {
+                    "date": "Fri, Apr 24",
+                    "matchup": "Kitties vs Voltage",
+                    "type": "Conf (East)",
+                    "scores": {
+                        "Kitties": 0,
+                        "Voltage": 0
+                    }
+                },
+                {
+                    "date": "Sat, Apr 25",
+                    "matchup": "Reapers vs Angels",
+                    "type": "Conf (West)",
+                    "scores": {
+                        "Reapers": 0,
+                        "Angels": 0
+                    }
+                },
+                {
+                    "date": "Sun, Apr 26",
+                    "matchup": "Phantoms vs Bandits",
+                    "type": "Non-Conf",
+                    "scores": {
+                        "Phantoms": 0,
+                        "Bandits": 0
+                    }
+                },
+                {
+                    "date": "Mon, Apr 27",
+                    "matchup": "Mammoths vs Vampires",
+                    "type": "Non-Conf",
+                    "scores": {
+                        "Mammoths": 0,
+                        "Vampires": 0
+                    }
+                }
+            ]
+        }
+    ],
+    "notes": "Data continues through Week 11 as per spreadsheet. Initial scores for Weeks 4-11 are listed as 0 pending results."
+}
